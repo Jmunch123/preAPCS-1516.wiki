@@ -1,0 +1,1 @@
+A command line is the starting point of a command. The commandline is good for organizing either lines of code or commands. To create a file in GNU/Linux put in the name of the file, add a dot, and type the specified file that you want. To edit a file in GNU/linux you type lf -t than that would alter the file
