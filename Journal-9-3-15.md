@@ -1,0 +1,1 @@
+The expectation for the problem solving rule will probably follow a straight forward follow the rules 1-5, though the rules were altered to fit in a CS sort of layout they will still represent and be followed all the same, with well thought out ansewrs of corse.
