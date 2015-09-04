@@ -1,0 +1,1 @@
+What kind of algorithimc art I would make would probably be an impiction of natures if it was pixelated on the screen. I could probably take the color of leaves and morph them into a certan patterns in multiple diffrent shades of that color. 
